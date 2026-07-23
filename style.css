@@ -1,0 +1,439 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    overflow-x: hidden;
+    width: 100%;
+}
+body{
+    background-color: rgb(1,1,14);
+    font-family: 'Roboto',sans-serif;
+    color:white;
+}
+img{
+    max-width: 100%;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    background-color: rgb(1,1,14);
+    padding:22px;
+    box-shadow: 0px 2px 6px 2px rgb(31,30,30);
+    color:white;
+
+}
+nav ul li a{
+    margin-inline: 22px;
+    text-decoration: none;
+    color:white;
+
+}
+ul li{
+    list-style: none;
+}
+
+nav ul{
+    margin-right: 63px;
+    margin-top: 6px;
+
+}
+.logo{
+    font-size: 25px;
+    margin-left:33px;
+    color:rgb(42,250,42);
+}
+.menuToggle{
+    display:none;
+    font-size: 26px;
+    color:rgb(42,250,42);
+    cursor:pointer;
+    margin-right: 20px;
+}
+ul li button{
+    width:100px;
+    height:33px;
+    background-color: rgb(4,100,4);
+    border:none;
+    color:white;
+    font-size: 18px;
+}
+ul li button:hover{
+    border:2px solid white;
+    background-color: transparent;
+    color:rgb(20,251,20);
+    cursor:pointer;
+}
+
+ul li a:hover{
+  color:rgb(20,251,20);
+  border-bottom:2px solid rgb(20,251,20);
+}
+
+.home{
+    display:flex;
+    justify-content: center;
+
+}
+.home img{
+    width:59%;
+    margin-top: 130px;
+    margin-left:-174px;
+
+}
+.home .homeText{
+    margin-top:200px;
+    margin-left:44px;
+}
+.homeText h1{
+    font-size: 85px;
+    color:rgb(55,248,55);
+}
+.homeText h3{
+    margin-top: 22px;
+    font-size: 22px;
+
+}
+.homeText p{
+      margin-top: 22px;
+     color:silver;
+}
+
+.homeText button{
+    margin-top: 22px;
+    font-size: 22px;
+    width:140px;
+    height:40px;
+    background-color: green;
+    color:white;
+    border:none;
+}
+
+.homeText button:hover{
+    border:2px solid white;
+    background-color: transparent;
+    color:rgb(23,252,23);
+}
+.head{
+    text-align: center;
+    padding:95px;
+}
+.head span{
+    color:rgb(37,244,37);
+    
+}
+.ourProgram{
+    display:flex;
+    justify-content:center;
+
+}
+.ourProgram .crd{
+ margin-inline: 22px;
+ text-align: center;
+ 
+}
+.ourProgram .crd img:hover{
+    width:103%;
+
+}
+.ourPlan{
+    display:flex;
+    justify-content: center;
+}
+
+.ourPlan .card{
+    width:300px;
+    height:400px;
+    background-color: rgb(36, 35, 35);
+    text-align: center;
+    padding:4px;
+    margin-inline: 22px;
+}
+
+.card i{
+    font-size: 22px;
+    color:orange;
+    margin-top: 22px;
+}
+.card h3{
+    margin-top: 22px;
+    color:rgb(58,249,58);
+
+}
+.card h1{
+    margin-top: 22px;
+    color:rgb(24,255,24);
+    
+}
+.card p{
+    margin-top: 12px;
+    color:silver;
+}
+.card button{
+    margin-top:22px;
+    width: 130px;
+    height:38px;
+    background-color: orange;
+    border:none;
+    color:white;
+   font-size: 18px;
+}
+.card button:hover{
+    border:2px solid white;
+    background:transparent;
+    color:rgb(35,252,35);
+    cursor:pointer;
+
+}
+.card:hover{
+   transition: 0.7s ease;
+   width:310px;
+   height:440px;
+   background-color: black;
+   font-size: 19px;
+   cursor:pointer;
+
+}
+
+.ourBlog{
+    display:flex;
+    justify-content: center;
+}
+.ourBlog .blogCard{
+    width:300px;
+    height:400px;
+    margin-inline:22px;
+    background-color: rgb(42,41,41);
+
+}
+.blogCard img{
+    width:100%;
+}
+.blogCard p{
+    margin-top: 22px;
+}
+.blogText a{
+    text-decoration: none;
+    width:100px;
+    padding:8px;
+    background-color: green;
+    color:white;
+    position: absolute;
+    margin-top: 22px;
+    cursor:pointer;
+}
+.blogText{
+    margin-top:11px;
+    margin-left: 6px;
+}
+
+.contactPage{
+    display:flex;
+    justify-content: center;
+}
+.contactText{
+margin-left: 33px;
+color:rgb(33,249,33);
+margin-top: 134px;
+font-size: 32px;
+}
+.contactPage img{
+    width: 28%;
+    margin-left: -33px;
+}
+.contactus{
+    text-align: center;
+    margin-top: 22px;
+
+}
+.contactus input{
+    width:350px;
+    height:33px;
+    border-radius: 2px;
+    border:none;
+    padding:8px;
+    outline: none;
+    font-size: 22px;
+    margin-top: 18px;
+}
+
+.contactus button{
+    width:350px;
+    height:38px;
+    background-color: rgb(41,249,41);
+    color:white;
+    border:none;
+    font-size: 22px;
+    border-radius: 2px;
+    margin-top: 22px;
+    
+}
+.contactus button:hover{
+    border:2px solid white;
+    background-color: transparent;
+    color:rgb(27,246,27);
+
+}
+.footer{
+    display:flex;
+    justify-content: center;
+    margin-top:53px;
+    padding:22px;
+    box-shadow: 0px 2px 6px 4px rgb(36,36,36);
+
+}
+
+.footer .footerText{
+    margin-inline: 73px;
+    margin-top: 33px;
+
+}
+.footerText p{
+    margin-top:11px;
+    color:silver;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 768px){
+    /* nav */
+    nav{
+        flex-wrap: wrap;
+        align-items: center;
+        padding:18px;
+    }
+    .logo{
+        font-size: 16px;
+        margin-left: 6px;
+    }
+    .logo h1{
+        font-size: 1.6em;
+    }
+    .menuToggle{
+        display:block;
+        font-size: 22px;
+        margin-right: 6px;
+    }
+    nav ul{
+        display:none;
+        flex-basis: 100%;
+        margin:0;
+    }
+    nav ul.open{
+        display:block;
+    }
+    nav ul li{
+        display:flex;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 14px;
+    }
+    nav ul li a{
+        margin:0;
+        padding:12px 0;
+    }
+    ul li button{
+        width:100%;
+        margin-top: 10px;
+    }
+
+    /* hero */
+    .home{
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        padding-top: 90px;
+    }
+    .home img{
+        width:80%;
+        margin:0 auto;
+    }
+    .home .homeText{
+        margin:30px 0 0 0;
+    }
+    .homeText h1{
+        font-size: 40px;
+    }
+    .homeText h3{
+        font-size: 18px;
+    }
+
+    /* section headings */
+    .head{
+        padding:40px 15px;
+    }
+    .head h1{
+        font-size: 26px;
+    }
+
+    /* program / plan / blog cards */
+    .ourProgram,
+    .ourPlan,
+    .ourBlog{
+        flex-wrap: wrap;
+        gap:22px;
+    }
+    .ourProgram .crd,
+    .ourPlan .card,
+    .ourBlog .blogCard{
+        margin-inline: 0;
+    }
+    .ourProgram .crd img{
+        width:100%;
+    }
+    .ourPlan .card,
+    .ourBlog .blogCard{
+        width:90%;
+        max-width: 340px;
+        height:auto;
+        padding-bottom: 20px;
+    }
+    .card h1{
+        font-size: 22px;
+    }
+    .blogText a{
+        position: static;
+        display:inline-block;
+    }
+
+    /* contact */
+    .contactPage{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .contactText{
+        margin:0 0 20px 0;
+        font-size: 24px;
+    }
+    .contactText h1{
+        font-size: 1.4em;
+    }
+    .contactPage img{
+        width:70%;
+        margin:0 auto;
+    }
+    .contactus h1{
+        font-size: 24px;
+    }
+    .contactus input,
+    .contactus button{
+        width:90%;
+        max-width: 350px;
+    }
+
+    /* footer */
+    .footer{
+        flex-wrap: wrap;
+        gap:20px;
+    }
+    .footer .footerText{
+        margin-inline: 0;
+        width:100%;
+        text-align: center;
+    }
+}
